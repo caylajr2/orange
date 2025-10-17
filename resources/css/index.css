@@ -1,0 +1,81 @@
+* {
+    font-family: Helvetica;
+}
+
+#website-title {
+    /* background-size: 100%; */
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 1rem;
+}
+#website-title h1 {
+    font-size: 8rem;
+    color: orangered;
+}
+#website-title img {
+    width: 8.5rem;
+    height: 8.4rem;
+}
+
+#mission {
+    background-color: rgb(255, 170, 0);
+    padding: 2rem;
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    border-radius: 1rem;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+#products-section {
+    background-color: orangered;
+    margin: 10rem 0rem;
+}
+
+#products-section h1 {
+    padding-top: 3rem;
+    text-align: center;
+}
+
+#products {
+    padding: 5rem;
+    width: 90%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.product {
+    margin: 1rem;
+    padding: 5rem;
+    border-radius: 1rem;
+    width: 25%;
+    background-color: rgb(255, 170, 0);
+    box-shadow: 2px 2px rgb(210, 57, 1);
+}
+
+#members-section {
+    margin: 10rem 0rem;
+    background-color: rgb(255, 170, 0);
+}
+
+#members {
+    padding: 5rem;
+    width: 90%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.member {
+    margin: 1rem;
+    padding: 5rem;
+    border-radius: 1rem;
+    width: 25%;
+    background-color: orangered;
+    box-shadow: 2px 2px rgb(170, 49, 5);
+}
